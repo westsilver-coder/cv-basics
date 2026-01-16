@@ -44,7 +44,3 @@ Since this is a personal study project, **most code comments are written in Kore
 - Automatic cropping based on bounding box coordinates  
 
 ---
-
-## Notes  
-This repository prioritizes **conceptual understanding and hands-on practice** rather than optimization or production-level code.  
-It is intended as a learning log that can be extended with more advanced topics such as geometric transformations, camera models, and 3D reconstruction.
